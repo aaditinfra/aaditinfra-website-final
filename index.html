@@ -854,52 +854,12 @@
         <div class="eyebrow">Packages</div>
         <h2>Choose Your Level of Luxury</h2>
         <p class="lead">Three packages, priced per sq ft. Your price is agreed once the design is frozen and stays fixed until handover.</p>
-        <div class="grid g3" role="radiogroup" aria-label="Choose a package">
-          <div class="card price pk" data-pk="Royal" data-rate="2899" role="radio" aria-checked="false" tabindex="0">
-            <span class="sel-b">Selected</span>
-            <h3>Royal</h3>
-            <div class="amt">Rs. 2,899 /sq.ft</div>
-            <small>Timeline 12 to 15 months</small>
-            <ul>
-              <li>Structural design</li>
-              <li>Architectural design</li>
-              <li>2D plans</li>
-              <li>3D elevation</li>
-              <li>Interior design</li>
-              <li>Approval support</li>
-              <li>Site supervision</li>
-              <li>Maximum number of initial floor-plan options</li>
-            </ul>
-            <div class="pkb">
-              <button type="button" class="btn pk-b">Select Royal</button>
-              <a class="vl" href="#contact">Enquire about Royal &rarr;</a>
-            </div>
-          </div>
-          <div class="card price pk" data-pk="Premium" data-rate="2399" role="radio" aria-checked="false" tabindex="0">
-            <span class="sel-b">Selected</span>
-            <h3>Premium</h3>
-            <div class="amt">Rs. 2,399 /sq.ft</div>
-            <small>Timeline 12 to 15 months</small>
-            <ul>
-              <li>Structural design</li>
-              <li>Architectural design</li>
-              <li>2D plans</li>
-              <li>3D elevation</li>
-              <li>Interior design</li>
-              <li>Approval support</li>
-              <li>Site supervision</li>
-              <li>Maximum number of initial floor-plan options</li>
-            </ul>
-            <div class="pkb">
-              <button type="button" class="btn pk-b">Select Premium</button>
-              <a class="vl" href="#contact">Enquire about Premium &rarr;</a>
-            </div>
-          </div>
+        <div class="grid g3 package-grid" role="radiogroup" aria-label="Choose a package">
           <div class="card price pk" data-pk="Classical" data-rate="2099" role="radio" aria-checked="false" tabindex="0">
             <span class="sel-b">Selected</span>
             <h3>Classical</h3>
-            <div class="amt">Rs. 2,099 /sq.ft</div>
-            <small>Timeline 15 to 18 months</small>
+            <div class="amt">Rs. 2,099 <small>/sq.ft</small></div>
+            <small class="timeline">Timeline 15 to 18 months</small>
             <ul>
               <li>Structural design</li>
               <li>Architectural design</li>
@@ -915,6 +875,47 @@
               <a class="vl" href="#contact">Enquire about Classical &rarr;</a>
             </div>
           </div>
+          <div class="card price pk" data-pk="Premium" data-rate="2399" role="radio" aria-checked="false" tabindex="0">
+            <span class="sel-b">Selected</span>
+            <span class="package-note">Signature choice</span>
+            <h3>Premium</h3>
+            <div class="amt">Rs. 2,399 <small>/sq.ft</small></div>
+            <small class="timeline">Timeline 12 to 15 months</small>
+            <ul>
+              <li>Structural design</li>
+              <li>Architectural design</li>
+              <li>2D plans</li>
+              <li>3D elevation</li>
+              <li>Interior design</li>
+              <li>Approval support</li>
+              <li>Site supervision</li>
+              <li>Maximum number of initial floor-plan options</li>
+            </ul>
+            <div class="pkb">
+              <button type="button" class="btn pk-b">Select Premium</button>
+              <a class="vl" href="#contact">Enquire about Premium &rarr;</a>
+            </div>
+          </div>
+          <div class="card price pk" data-pk="Royal" data-rate="2899" role="radio" aria-checked="false" tabindex="0">
+            <span class="sel-b">Selected</span>
+            <h3>Royal</h3>
+            <div class="amt">Rs. 2,899 <small>/sq.ft</small></div>
+            <small class="timeline">Timeline 12 to 15 months</small>
+            <ul>
+              <li>Structural design</li>
+              <li>Architectural design</li>
+              <li>2D plans</li>
+              <li>3D elevation</li>
+              <li>Interior design</li>
+              <li>Approval support</li>
+              <li>Site supervision</li>
+              <li>Maximum number of initial floor-plan options</li>
+            </ul>
+            <div class="pkb">
+              <button type="button" class="btn pk-b">Select Royal</button>
+              <a class="vl" href="#contact">Enquire about Royal &rarr;</a>
+            </div>
+          </div>
         </div>
         <div class="calc">
           <div>
@@ -924,9 +925,9 @@
             <p id="ce" class="note ce" role="alert" hidden>Enter a built-up area between 100 and 100,000 sq.ft.</p>
             <label for="pl" style="margin-top:12px">Package</label>
             <select id="pl">
+              <option value="2099" selected>Classical (Rs. 2,099)</option>
+              <option value="2399">Premium (Rs. 2,399)</option>
               <option value="2899">Royal (Rs. 2,899)</option>
-              <option value="2399" selected>Premium (Rs. 2,399)</option>
-              <option value="2099">Classical (Rs. 2,099)</option>
             </select>
           </div>
           <div class="out">
@@ -938,33 +939,33 @@
         <h3 style="margin:40px 0 6px">What is in each package</h3>
         <p class="note" style="margin:0 0 14px">The column for your selected package is highlighted.</p>
         <div class="mt">
-          <table data-sel="Premium">
+          <table data-sel="Classical">
             <thead>
               <tr>
                 <th>Material</th>
-                <th>Royal</th>
-                <th>Premium</th>
                 <th>Classical</th>
+                <th>Premium</th>
+                <th>Royal</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th>Cement</th>
-                <td>Birla Super</td>
-                <td>UltraTech</td>
                 <td>Maha Cement</td>
+                <td>UltraTech</td>
+                <td>Birla Super</td>
               </tr>
               <tr>
                 <th>Steel</th>
-                <td>Tata</td>
-                <td>Tata</td>
                 <td>RD</td>
+                <td>Tata</td>
+                <td>Tata</td>
               </tr>
               <tr>
                 <th>Bricks / blocks</th>
+                <td>Good quality solid blocks</td>
                 <td>Sobha solid blocks</td>
                 <td>Sobha solid blocks</td>
-                <td>Local solid blocks</td>
               </tr>
               <tr>
                 <th>Sand</th>
@@ -974,63 +975,63 @@
               </tr>
               <tr>
                 <th>Electrical wires</th>
-                <td>Finolex or equivalent</td>
-                <td>Finolex or equivalent</td>
                 <td>Anchor</td>
+                <td>Finolex or equivalent</td>
+                <td>Finolex or equivalent</td>
               </tr>
               <tr>
                 <th>Plumbing pipes</th>
-                <td>Astral or Supreme</td>
-                <td>Astral or Supreme</td>
                 <td>Good Quality Pipes</td>
+                <td>Astral or Supreme</td>
+                <td>Astral or Supreme</td>
               </tr>
               <tr>
                 <th>Flooring</th>
-                <td>Marble</td>
-                <td>Kajaria or Somany tiles</td>
                 <td>Basic tiles</td>
+                <td>Kajaria or Somany tiles</td>
+                <td>Marble</td>
               </tr>
               <tr>
                 <th>Putty</th>
+                <td>JSW</td>
+                <td>JSW</td>
                 <td>Birla</td>
-                <td>JSW</td>
-                <td>JSW</td>
               </tr>
               <tr>
                 <th>Internal paint</th>
-                <td>Asian Royal / Opus Premium</td>
-                <td>Asian / Opus Internal Emulsion</td>
                 <td>Asian / Opus Basic Internal Emulsion</td>
+                <td>Asian / Opus Internal Emulsion</td>
+                <td>Asian Royal / Opus Premium</td>
               </tr>
               <tr>
                 <th>Switches</th>
-                <td>Legrand Myrius</td>
-                <td>Legrand Premium</td>
                 <td>Anchor</td>
+                <td>Legrand Premium</td>
+                <td>Legrand Myrius</td>
               </tr>
               <tr>
                 <th>Kitchen top</th>
+                <td>Black granite</td>
+                <td>Black granite</td>
                 <td>Quartz</td>
-                <td>Black granite</td>
-                <td>Black granite</td>
               </tr>
               <tr>
                 <th>External paint*</th>
-                <td>Asian, 7 years</td>
-                <td>Asian, 5 years</td>
                 <td>Asian, 3 years</td>
+                <td>Asian, 5 years</td>
+                <td>Asian, 7 years</td>
               </tr>
               <tr>
                 <th>Sanitary ware*</th>
-                <td>Jaquar Premium / Kohler</td>
+                <td>Good Quality Sanitary ware</td>
                 <td>Jaquar Economical</td>
-                <td>Local</td>
+                <td>Jaquar Premium / Kohler</td>
               </tr>
               <tr>
                 <th>Sump*</th>
-                <td>RCC</td>
-                <td>RCC</td>
                 <td>Block</td>
+                <td>RCC</td>
+                <td>RCC</td>
               </tr>
               <tr>
                 <th>Doors &amp; windows</th>
@@ -1182,9 +1183,9 @@
             <label for="pk">Package</label>
             <select id="pk" name="package">
               <option>Not decided</option>
-              <option>Royal</option>
-              <option>Premium</option>
               <option>Classical</option>
+              <option>Premium</option>
+              <option>Royal</option>
             </select>
           </div>
           <div>
